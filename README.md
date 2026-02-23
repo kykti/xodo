@@ -29,3 +29,11 @@ You can use your favorite Unix commands to boost your productivity in Xodo. If y
 - **Firebase** (OAuth2 & Firestore)
 ### Cryptography
 - Web Crypto API (**PBKDF2** for hashing, **AES-GCM** for en/decryption)
+
+## 4. Firebase setup (required for local development)
+1. In Firebase Console, open your project → **Project settings** → **Your apps** → select your **Web app**.
+2. Copy the Firebase config values (`apiKey`, `authDomain`, `projectId`, `storageBucket`, `messagingSenderId`, `appId`, optional `measurementId`).
+3. Create `.env.local` from `.env.local.example` and paste the values.
+4. Restart the Next.js dev server after changing env vars.
+
+If you see `Firebase: Error (auth/invalid-api-key)`, your `NEXT_PUBLIC_FIREBASE_API_KEY` is missing, placeholder, or from a different Firebase project than the rest of your config.
