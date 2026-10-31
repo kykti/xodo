@@ -1,8 +1,6 @@
 # Xodo: Privacy & Keyboard-first Todo App
 An End-to-End Encrypted (E2EE), keyboard-centric productivity web app with Unix-like commands
 
-> try out here: [https://xodo.ktiong.com](https://xodo.ktiong.com)
-
 <img src="img/todo.png">
 
 ## 1. Why it's secure?
