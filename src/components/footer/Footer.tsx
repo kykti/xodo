@@ -21,7 +21,6 @@ const footerSections: FooterSection[] = [
   {
     title: "FAQ",
     links: [
-      { label: "list of commands", href: "https://ktiong.com/xodo-doc" },
       { label: "source code", href: "https://github.com/kuntiniong/xodo" },
     ],
   },
@@ -29,7 +28,6 @@ const footerSections: FooterSection[] = [
     title: "SOCIALS",
     links: [
       { label: "github", href: "https://github.com/kuntiniong" },
-      { label: "ktiong.com", href: "https://ktiong.com" },
     ],
   },
 ];
